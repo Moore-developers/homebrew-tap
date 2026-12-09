@@ -1,15 +1,15 @@
 cask "pax-connect" do
-  version "1.0.2"
-  sha256 "7ca1e64d6ee07e1686eba2f79886904d28c050d27ca61ade8f9ccc1a2231d5fa"
+  version "1.6.1"
+  sha256 "61159f265f2b16626e1c14c31642c8d6a417c7280cd1b0ecec8d70d70cdb525d"
 
   url "https://github.com/Moore-developers/pax-connect-app/releases/download/v#{version}/PaxConnect-#{version}-arm64.dmg",
       verified: "github.com/Moore-developers/pax-connect-app/"
   name "Pax Connect"
-  desc "Native macOS 26 sing-box proxy, AI token cost advisor & 59-tool local MCP"
+  desc "Native macOS sing-box proxy, AI token cost guard & 10-tool local MCP"
   homepage "https://paxproxy.org/"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :tahoe"
+  depends_on macos: ">= :sequoia"
 
   app "PaxConnect.app"
 
