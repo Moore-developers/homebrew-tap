@@ -1,6 +1,6 @@
 cask "pax-connect" do
-  version "1.8.1"
-  sha256 "f42308facda602e3d5dd7758458b86403d74464d109a8c5440003edc5e9868b8"
+  version "1.9.0"
+  sha256 "ac0917574b057cab3b046e89504a47e25d3b570efd1805d2ef3e6b7e16c99e86"
 
   url "https://github.com/Moore-developers/pax-connect-app/releases/download/v#{version}/PaxConnect-#{version}-arm64.dmg",
       verified: "github.com/Moore-developers/pax-connect-app/"
